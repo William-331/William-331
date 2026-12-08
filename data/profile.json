@@ -9,26 +9,18 @@
     "total_xp": 23,
     "xp_in_level": 23,
     "xp_to_next": 37,
-    "action": "idle",
-    "status": "待在桌边",
+    "action": "sleep",
+    "status": "窗边休息",
     "unlocks": [
       "纸箱与小碗"
     ]
   },
   "today": {
-    "date": "2026-12-06",
-    "contributions": 2,
-    "earned_xp": 5
+    "date": "2026-12-08",
+    "contributions": 0,
+    "earned_xp": 0
   },
   "week": [
-    {
-      "date": "2026-11-30",
-      "count": 0
-    },
-    {
-      "date": "2026-12-01",
-      "count": 0
-    },
     {
       "date": "2026-12-02",
       "count": 0
@@ -48,6 +40,14 @@
     {
       "date": "2026-12-06",
       "count": 2
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
     }
   ],
   "projects": [
@@ -85,13 +85,13 @@
     }
   ],
   "source": "github",
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-08",
   "calendar_basis": "GitHub 贡献日历日期（UTC）；GitHub 可能延迟计入贡献。",
   "calendar": {
     "total": 63,
     "active_days": 16,
     "start": "2025-12-07",
-    "end": "2026-12-06",
+    "end": "2026-12-08",
     "days": [
       {
         "date": "2025-12-07",
@@ -1552,6 +1552,14 @@
       {
         "date": "2026-12-06",
         "count": 2
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0
+      },
+      {
+        "date": "2026-12-08",
+        "count": 0
       }
     ]
   },
@@ -1707,9 +1715,9 @@
   "organizations": [],
   "repositories": [
     {
-      "name": "pm25-tsfm-study",
-      "url": "https://github.com/William-331/pm25-tsfm-study",
-      "description": "Forecasting Beijing PM2.5 During High-Pollution Hours · How reliable are pretrained time series models when pollution is high? We compare six methods that use the same 72 hours of ",
+      "name": "William-331",
+      "url": "https://github.com/William-331/William-331",
+      "description": "William & Kouzi — a little cat growing with GitHub contributions, right in the profile README.",
       "language": "Python",
       "updated_on": "2026-12-06",
       "stars": 0,
@@ -1720,11 +1728,11 @@
       "featured": false
     },
     {
-      "name": "William-331",
-      "url": "https://github.com/William-331/William-331",
-      "description": "William & Kouzi — a little cat growing with GitHub contributions, right in the profile README.",
+      "name": "pm25-tsfm-study",
+      "url": "https://github.com/William-331/pm25-tsfm-study",
+      "description": "Forecasting Beijing PM2.5 During High-Pollution Hours · How reliable are pretrained time series models when pollution is high? We compare six methods that use the same 72 hours of ",
       "language": "Python",
-      "updated_on": "2026-12-05",
+      "updated_on": "2026-12-06",
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -1778,7 +1786,7 @@
   },
   "visibility_note": "公开数据视角；与你登录后看到的私有贡献及组织信息可能不同。",
   "scrapbook": {
-    "days_together": 20,
+    "days_together": 22,
     "active_days": 4,
     "languages": [
       "HTML",
