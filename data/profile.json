@@ -16,19 +16,11 @@
     ]
   },
   "today": {
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "contributions": 0,
     "earned_xp": 0
   },
   "week": [
-    {
-      "date": "2026-12-02",
-      "count": 0
-    },
-    {
-      "date": "2026-12-03",
-      "count": 0
-    },
     {
       "date": "2026-12-04",
       "count": 0
@@ -47,6 +39,14 @@
     },
     {
       "date": "2026-12-08",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
       "count": 0
     }
   ],
@@ -85,13 +85,13 @@
     }
   ],
   "source": "github",
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-10",
   "calendar_basis": "GitHub 贡献日历日期（UTC）；GitHub 可能延迟计入贡献。",
   "calendar": {
     "total": 63,
     "active_days": 16,
     "start": "2025-12-07",
-    "end": "2026-12-08",
+    "end": "2026-12-10",
     "days": [
       {
         "date": "2025-12-07",
@@ -1560,6 +1560,14 @@
       {
         "date": "2026-12-08",
         "count": 0
+      },
+      {
+        "date": "2026-12-09",
+        "count": 0
+      },
+      {
+        "date": "2026-12-10",
+        "count": 0
       }
     ]
   },
@@ -1786,7 +1794,7 @@
   },
   "visibility_note": "公开数据视角；与你登录后看到的私有贡献及组织信息可能不同。",
   "scrapbook": {
-    "days_together": 22,
+    "days_together": 24,
     "active_days": 4,
     "languages": [
       "HTML",
