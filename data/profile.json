@@ -16,15 +16,11 @@
     ]
   },
   "today": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "contributions": 0,
     "earned_xp": 0
   },
   "week": [
-    {
-      "date": "2026-12-13",
-      "count": 0
-    },
     {
       "date": "2026-12-14",
       "count": 0
@@ -47,6 +43,10 @@
     },
     {
       "date": "2026-12-19",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
       "count": 0
     }
   ],
@@ -85,42 +85,14 @@
     }
   ],
   "source": "github",
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "calendar_basis": "GitHub 贡献日历日期（UTC）；GitHub 可能延迟计入贡献。",
   "calendar": {
     "total": 63,
     "active_days": 16,
-    "start": "2025-12-14",
-    "end": "2026-12-19",
+    "start": "2025-12-21",
+    "end": "2026-12-20",
     "days": [
-      {
-        "date": "2025-12-14",
-        "count": 0
-      },
-      {
-        "date": "2025-12-15",
-        "count": 0
-      },
-      {
-        "date": "2025-12-16",
-        "count": 0
-      },
-      {
-        "date": "2025-12-17",
-        "count": 0
-      },
-      {
-        "date": "2025-12-18",
-        "count": 0
-      },
-      {
-        "date": "2025-12-19",
-        "count": 0
-      },
-      {
-        "date": "2025-12-20",
-        "count": 0
-      },
       {
         "date": "2025-12-21",
         "count": 0
@@ -1576,6 +1548,10 @@
       {
         "date": "2026-12-19",
         "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
       }
     ]
   },
@@ -1735,7 +1711,7 @@
       "url": "https://github.com/William-331/William-331",
       "description": "William & Kouzi — a little cat growing with GitHub contributions, right in the profile README.",
       "language": "Python",
-      "updated_on": "2026-12-18",
+      "updated_on": "2026-12-19",
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -1802,7 +1778,7 @@
   },
   "visibility_note": "公开数据视角；与你登录后看到的私有贡献及组织信息可能不同。",
   "scrapbook": {
-    "days_together": 33,
+    "days_together": 34,
     "active_days": 4,
     "languages": [
       "HTML",
