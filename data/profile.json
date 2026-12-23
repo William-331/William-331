@@ -16,15 +16,11 @@
     ]
   },
   "today": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "contributions": 0,
     "earned_xp": 0
   },
   "week": [
-    {
-      "date": "2026-12-16",
-      "count": 0
-    },
     {
       "date": "2026-12-17",
       "count": 0
@@ -47,6 +43,10 @@
     },
     {
       "date": "2026-12-22",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
       "count": 0
     }
   ],
@@ -85,13 +85,13 @@
     }
   ],
   "source": "github",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-23",
   "calendar_basis": "GitHub 贡献日历日期（UTC）；GitHub 可能延迟计入贡献。",
   "calendar": {
     "total": 63,
     "active_days": 16,
     "start": "2025-12-21",
-    "end": "2026-12-22",
+    "end": "2026-12-23",
     "days": [
       {
         "date": "2025-12-21",
@@ -1560,6 +1560,10 @@
       {
         "date": "2026-12-22",
         "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0
       }
     ]
   },
@@ -1719,7 +1723,7 @@
       "url": "https://github.com/William-331/William-331",
       "description": "William & Kouzi — a little cat growing with GitHub contributions, right in the profile README.",
       "language": "Python",
-      "updated_on": "2026-12-21",
+      "updated_on": "2026-12-22",
       "stars": 0,
       "forks": 0,
       "archived": false,
@@ -1786,7 +1790,7 @@
   },
   "visibility_note": "公开数据视角；与你登录后看到的私有贡献及组织信息可能不同。",
   "scrapbook": {
-    "days_together": 36,
+    "days_together": 37,
     "active_days": 4,
     "languages": [
       "HTML",
